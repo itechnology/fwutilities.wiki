@@ -1,10 +1,10 @@
 ## About File Watcher Console
 
-File Watcher Console is a simple command line file watcher application that can be configured using [XML configuration](XML%20configuration.html) files. The configuration is entered directly to the [XML configuration](XML%20configuration.html) files. You can use [XML configuration](XML%20configuration.html) files from any other File Watcher Utilities application.  
+File Watcher Console is a simple command line file watcher application that can be configured using [XML configuration](XML-configuration-files) files. The configuration is entered directly to the [XML configuration](XML-configuration-files) files. You can use [XML configuration](XML-configuration-files) files from any other File Watcher Utilities application.  
 
 ## File Watcher Console command line arguments
 
-The application reads command line arguments from the command prompt at startup. The command line arguments can be used to specify how the main application behaves. To configure how the file system is monitored see [XML configuration](XML%20configuration.html).  
+The application reads command line arguments from the command prompt at startup. The command line arguments can be used to specify how the main application behaves. To configure how the file system is monitored see [XML configuration](XML-configuration-files).  
 
 ### Command line arguments usage
 
@@ -78,7 +78,7 @@ FileWatcherConsole.exe [-a] [-r] [-b:x] | [-e | -l | /?]
 
 ## File Watcher Console example XML configuration files
 
-The application creates three different daemon configurations in the fwatcher.xml [XML configuration](XML%20configuration.html) file when the '-e write example configuration files' command line argument is specified. The example XML configuration sets the application to monitor the application root folder for '*.txt' file changes.  
+The application creates three different daemon configurations in the fwatcher.xml [XML configuration](XML-configuration-files) file when the '-e write example configuration files' command line argument is specified. The example XML configuration sets the application to monitor the application root folder for '*.txt' file changes.  
 
 ### List of example daemons
 
