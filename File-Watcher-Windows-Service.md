@@ -1,10 +1,10 @@
 ## About File Watcher Windows Service
 
-File Watcher Windows Service is a simple windows service file watcher application that can be configured using [XML configuration](XML%20configuration.html) files. The configuration is entered directly to the [XML configuration](XML%20configuration.html) files. You can use [XML configuration](XML%20configuration.html) files from any other File Watcher Utilities application.  
+File Watcher Windows Service is a simple windows service file watcher application that can be configured using [XML configuration](XML-configuration-files) files. The configuration is entered directly to the [XML configuration](XML-configuration-files) files. You can use [XML configuration](XML-configuration-files) files from any other File Watcher Utilities application.  
 
 ## File Watcher Windows Service start parameters
 
-The application reads start parameters at startup. The start parameters can be used to specify how the main application behaves. To configure how the file system is monitored see [XML configuration](XML%20configuration.html).  
+The application reads start parameters at startup. The start parameters can be used to specify how the main application behaves. To configure how the file system is monitored see [XML configuration](XML-configuration-files).  
 
 ### Start parameters usage
 
@@ -46,7 +46,7 @@ FileWatcherWindowsService.exe [-a] [-b:x]
 
 ## Logging
 
-See [Log file](Log%20file.html) for more details.  
+See [Log file](Log-File) for more details.  
 
 ## File Watcher Windows Service installation
 
