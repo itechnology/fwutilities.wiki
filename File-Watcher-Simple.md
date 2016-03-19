@@ -1,6 +1,6 @@
 ## About File Watcher Simple
 
-File Watcher Simple is a simple file watcher application with a grahical user interface. It allows the user to create file watchers easily without manual editing of [XML configuration](XML%20configuration.html) files. You can use [XML configuration](XML%20configuration.html) files from any other File Watcher Utilities application.  
+File Watcher Simple is a simple file watcher application with a grahical user interface. It allows the user to create file watchers easily without manual editing of [XML configuration](XML-configuration-files) files. You can use [XML configuration](XML-configuration-files) files from any other File Watcher Utilities application.  
 
 ## File Watcher Simple options
 
@@ -810,7 +810,7 @@ File Watcher Simple is a simple file watcher application with a grahical user in
 
 ## Logging
 
-See [Log file](Log%20file.html) for more details.  
+See [Log file](Log-File) for more details.  
 
 ## File Watcher Simple installation
 
