@@ -1,0 +1,3 @@
+## About the log file
+
+The application creates log file (fwatcher.log) in the application root folder. The application stores information about the file changes and the processes into the log file. The application also stores some application related infomation to the log file. See [XML configuration](XML-configuration-files) or [File Watcher Simple](File-Watcher-Simple) to specify what gets logged.
