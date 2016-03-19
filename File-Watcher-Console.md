@@ -116,7 +116,7 @@ The application creates three different daemon configurations in the fwatcher.xm
 
 ## Logging
 
-See [Log file](Log%20file.html) for more details.  
+See [Log file](Log-File) for more details.  
 
 ## File Watcher Console installation
 
